@@ -23,6 +23,7 @@ const EducationalPreview = () => {
 
       {formData?.education.map((education: any, index: number) => (
         <div key={index} className="my-5">
+          {/* University name */}
           <h2
             className="text-sm font-bold"
             style={{
@@ -31,10 +32,25 @@ const EducationalPreview = () => {
           >
             {education.universityName}
           </h2>
-          <h2 className="text-xs flex justify-between">
-            {education?.degree}
-            {education?.degree && education?.major && " in "}
-            {education?.major}
+
+          {/* Degree, Major, CGPA and Dates */}
+          <h2 className="text-xs flex justify-between items-start">
+            <div>
+              {/* Degree & Major */}
+              {education?.degree}
+              {education?.degree && education?.major && " in "}
+              {education?.major}
+
+              {/* ✅ CGPA — shown only if provided */}
+              {education?.cgpa && (
+                <span className="ml-1 text-gray-700 font-medium">
+                  {"("}CGPA: {education.cgpa}
+                  {")"}
+                </span>
+              )}
+            </div>
+
+            {/* Dates */}
             <span>
               {education?.startDate}
               {education?.startDate &&
@@ -45,6 +61,8 @@ const EducationalPreview = () => {
                 : education.endDate}
             </span>
           </h2>
+
+          {/* Description */}
           {education?.description && (
             <p className="text-xs my-2 text-justify">{education?.description}</p>
           )}

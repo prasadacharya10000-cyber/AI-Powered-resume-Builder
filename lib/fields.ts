@@ -48,6 +48,7 @@ interface EducationField {
   colSpan?: string;
 }
 
+// lib/fields.ts (updated educationFields)
 export const educationFields: EducationField[] = [
   {
     name: "universityName",
@@ -56,7 +57,9 @@ export const educationFields: EducationField[] = [
     colSpan: "col-span-2",
   },
   { name: "degree", label: "Degree", type: "text" },
-  { name: "major", label: "City", type: "text" },
+  { name: "major", label: "Major / Branch", type: "text" }, // fixed label
+  { name: "cgpa", label: "CGPA", type: "text" },
+  { name: "usn", label: "USN / Roll No.", type: "text" }, // <-- added
   { name: "startDate", label: "Start Date", type: "date" },
   { name: "endDate", label: "End Date", type: "date" },
   {
@@ -66,3 +69,53 @@ export const educationFields: EducationField[] = [
     colSpan: "col-span-2",
   },
 ];
+// append to existing file or add these exports
+
+export const projectFields = [
+  { name: "title", label: "Project Title", type: "text" },
+  { name: "link", label: "Project Link", type: "text" },
+  { name: "startDate", label: "Start Date", type: "date" },
+  { name: "endDate", label: "End Date", type: "date" },
+  { name: "techStack", label: "Tech Stack", type: "text" },
+  { name: "description", label: "Description", type: "textarea", colSpan: "col-span-2" },
+];
+
+export const internshipFields = [
+  { name: "role", label: "Role", type: "text" },
+  { name: "companyName", label: "Company Name", type: "text" },
+  { name: "city", label: "City", type: "text" },
+  { name: "startDate", label: "Start Date", type: "date" },
+  { name: "endDate", label: "End Date", type: "date" },
+  { name: "description", label: "Description", type: "textarea", colSpan: "col-span-2" },
+];
+
+export const certificateFields = [
+  { name: "certificateName", label: "Certificate Name", type: "text" },
+  { name: "organization", label: "Issuing Organization", type: "text" },
+  { name: "year", label: "Year", type: "text" },
+  { name: "description", label: "Description", type: "textarea", colSpan: "col-span-2" },
+];
+
+export const organizationFields = [
+  { name: "organizationName", label: "Organization", type: "text" },
+  { name: "role", label: "Role", type: "text" },
+  { name: "startDate", label: "Start Date", type: "date" },
+  { name: "endDate", label: "End Date", type: "date" },
+  { name: "description", label: "Description", type: "textarea", colSpan: "col-span-2" },
+];
+
+export const awardFields = [
+  { name: "title", label: "Award / Achievement", type: "text" },
+  { name: "issuer", label: "Issuer", type: "text" },
+  { name: "year", label: "Year", type: "text" },
+  { name: "description", label: "Description", type: "textarea", colSpan: "col-span-2" },
+];
+
+export const availableFonts = [
+  { label: "Inter (default)", value: "Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue'" },
+  { label: "Roboto", value: "Roboto, system-ui, -apple-system, 'Segoe UI', sans-serif" },
+  { label: "Lora (serif)", value: "Lora, Georgia, 'Times New Roman', serif" },
+  { label: "Montserrat", value: "Montserrat, system-ui, -apple-system, 'Segoe UI', sans-serif" },
+  { label: "Poppins", value: "Poppins, system-ui, -apple-system, 'Segoe UI', sans-serif" },
+];
+
