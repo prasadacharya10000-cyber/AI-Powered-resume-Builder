@@ -118,4 +118,3 @@ export const availableFonts = [
   { label: "Montserrat", value: "Montserrat, system-ui, -apple-system, 'Segoe UI', sans-serif" },
   { label: "Poppins", value: "Poppins, system-ui, -apple-system, 'Segoe UI', sans-serif" },
 ];
-

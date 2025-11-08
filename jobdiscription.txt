@@ -1,0 +1,583 @@
+💻 1. Software Engineer — Google
+
+Full Job Description:
+As a Software Engineer at Google, you will design, develop, test, and maintain scalable software systems that power products used by billions. You’ll work closely with cross-functional teams to deliver reliable, efficient, and user-friendly solutions.
+Responsibilities:
+
+Design large-scale distributed systems, APIs, and backend services.
+
+Write high-quality, efficient, and testable code in C++, Java, or Python.
+
+Participate in code reviews and software design discussions.
+
+Debug complex production issues and propose solutions.
+
+Collaborate with UX, Product, and DevOps teams to improve performance and usability.
+Skills Required:
+
+Strong foundation in algorithms, data structures, and OOP.
+
+Experience with distributed systems, cloud computing (GCP), or microservices.
+
+Version control (Git), Linux, and CI/CD knowledge.
+Qualifications:
+
+Bachelor’s or Master’s degree in Computer Science, IT, or related field.
+
+Internship or 1–2 years of relevant experience preferred.
+
+----------------------------------------------------------------
+🌐 2. Front-End Developer — Meta (Facebook)
+
+Full Job Description:
+At Meta, a Front-End Developer is responsible for creating fast, accessible, and visually stunning user interfaces for social products like Facebook, Instagram, and WhatsApp.
+Responsibilities:
+
+Develop responsive UIs with React, Next.js, and TypeScript.
+
+Collaborate with product designers to translate prototypes into live applications.
+
+Optimize page load times and performance metrics.
+
+Ensure accessibility and adherence to WCAG standards.
+
+Implement front-end testing using Jest or Cypress.
+Skills Required:
+
+HTML5, CSS3, JavaScript (ES6+), React.js, and Redux.
+
+Knowledge of REST APIs, GraphQL, and Figma integration.
+Qualifications:
+
+Bachelor’s degree in CS/IT or equivalent experience.
+
+Portfolio of responsive projects is a plus.
+
+---------------------------------------------------------------------------
+☁️ 3. Cloud Engineer — Microsoft Azure
+
+Full Job Description:
+As a Cloud Engineer at Microsoft, you’ll architect and maintain secure, scalable cloud infrastructure for enterprise clients.
+Responsibilities:
+
+Deploy and monitor applications using Azure Compute, Kubernetes, and Functions.
+
+Configure networking, storage, and virtual machines.
+
+Automate workflows with Terraform and Azure DevOps pipelines.
+
+Ensure data backup, redundancy, and cloud security compliance.
+
+Troubleshoot and optimize infrastructure costs.
+Skills Required:
+
+Azure services, PowerShell, Docker, Kubernetes, CI/CD.
+
+Understanding of cloud security and cost management.
+Qualifications:
+
+B.Tech in CS/IT/ECE.
+
+Azure Administrator (AZ-104) or Architect certification preferred.
+
+------------------------------------------------------------------------------
+🧠 4. AI Engineer — IBM
+
+Full Job Description:
+IBM’s AI Engineers create intelligent solutions for automation, analytics, and customer experience.
+Responsibilities:
+
+Develop and train machine learning models using large datasets.
+
+Integrate models into production through APIs or cloud platforms.
+
+Work with NLP, computer vision, and predictive analytics projects.
+
+Evaluate model performance and retrain using A/B testing.
+Skills Required:
+
+Python, TensorFlow, Scikit-learn, Pandas, NLP libraries.
+
+Cloud ML tools (IBM Watson, AWS SageMaker, or Azure ML).
+Qualifications:
+
+Bachelor’s/Master’s in AI, Data Science, or Computer Engineering.
+
+Experience in applied machine learning projects.
+
+---------------------------------------------------------------------------
+🔐 5. Cybersecurity Engineer — Cisco
+
+Full Job Description:
+A Cybersecurity Engineer at Cisco protects organizational assets through network security, risk management, and threat analysis.
+Responsibilities:
+
+Implement firewalls, IDS/IPS, and VPNs.
+
+Perform vulnerability assessments and penetration testing.
+
+Monitor real-time threats using SIEM tools (Splunk, QRadar).
+
+Develop incident response and recovery procedures.
+
+Ensure compliance with ISO 27001 and NIST standards.
+Skills Required:
+
+Networking (TCP/IP, DNS), ethical hacking tools, scripting (Python, Bash).
+
+Strong knowledge of Cisco firewalls and security protocols.
+Qualifications:
+
+B.Tech in ECE/IT/CSE.
+
+Certifications like CEH, CISSP, or CCNA Security preferred.
+
+-----------------------------------------------------------------------------
+⚙️ 6. Mechanical Design Engineer — Tata Motors
+
+Full Job Description:
+At Tata Motors, Mechanical Design Engineers create innovative automotive components that meet performance, durability, and safety standards.
+Responsibilities:
+
+Design mechanical systems using CAD and CAE tools.
+
+Conduct FEA simulations for stress, fatigue, and vibration.
+
+Prepare design documentation and BOMs.
+
+Collaborate with production to ensure manufacturability.
+
+Participate in product testing and validation.
+Skills Required:
+
+AutoCAD, CATIA, SolidWorks, ANSYS, GD&T.
+
+Understanding of materials science and manufacturing processes.
+Qualifications:
+
+B.E./B.Tech in Mechanical Engineering.
+
+Internship or experience in automotive design preferred.
+
+-----------------------------------------------------------------------------
+🏗️ 7. Civil Site Engineer — Larsen & Toubro (L&T)
+
+Full Job Description:
+L&T’s Site Engineers oversee and execute civil construction projects, ensuring quality, safety, and timely delivery.
+Responsibilities:
+
+Supervise on-site activities including concrete works, steel reinforcement, and layout verification.
+
+Prepare daily progress reports and coordinate with contractors.
+
+Ensure adherence to project timelines and quality standards.
+
+Inspect materials and manage site manpower.
+
+Enforce safety protocols and environmental regulations.
+Skills Required:
+
+AutoCAD, MS Project, Primavera, Construction Safety.
+
+Strong leadership and problem-solving abilities.
+Qualifications:
+
+B.E./B.Tech in Civil Engineering.
+
+------------------------------------------------------------------------
+⚡ 8. Electrical Design Engineer — Siemens
+
+Full Job Description:
+As an Electrical Design Engineer at Siemens, you’ll design and test electrical systems for automation and energy projects.
+Responsibilities:
+
+Design control panels, wiring diagrams, and power distribution systems.
+
+Simulate circuits and validate performance.
+
+Collaborate with PLC/SCADA programmers.
+
+Support field installation and commissioning.
+Skills Required:
+
+AutoCAD Electrical, MATLAB/Simulink, PLC, SCADA.
+
+Knowledge of IEC and IEEE standards.
+Qualifications:
+
+B.Tech in Electrical or EEE.
+
+--------------------------------------------------------------------------
+🤖 9. Robotics Engineer — Boston Dynamics
+
+Full Job Description:
+Boston Dynamics Robotics Engineers design advanced robots capable of real-world tasks using AI and mechanical precision.
+Responsibilities:
+
+Develop motion planning and control algorithms.
+
+Integrate sensors (LIDAR, cameras) and actuators.
+
+Simulate robotic behavior using ROS and Gazebo.
+
+Perform hardware integration and testing.
+Skills Required:
+
+C++, Python, ROS, Computer Vision, Control Systems.
+
+Mechanical and electrical integration knowledge.
+Qualifications:
+
+B.Tech/M.Tech in Robotics, Mechatronics, or ECE.
+
+--------------------------------------------------------------------------
+🧪 10. Research Engineer — ISRO (Indian Space Research Organisation)
+
+Full Job Description:
+ISRO’s Research Engineers work on spacecraft design, propulsion systems, and mission-critical components.
+Responsibilities:
+
+Design and simulate mechanical, electronic, or propulsion systems.
+
+Develop prototypes and test performance in lab environments.
+
+Prepare technical documentation and research papers.
+
+Collaborate with interdisciplinary teams for mission readiness.
+Skills Required:
+
+MATLAB, ANSYS, LabVIEW, CAD, Embedded Systems.
+Qualifications:
+
+B.E./B.Tech or M.Tech in Mechanical, Electrical, or Aerospace Engineering.
+
+Strong academic record (minimum 65–70%).
+
+
+-------------------------------------------------------------
+1. Data Engineer — Amazon
+
+Full Job Description:
+At Amazon, Data Engineers build and maintain large-scale data pipelines to enable analytics, reporting, and machine learning.
+Responsibilities:
+
+Design and implement ETL processes for structured and unstructured data.
+
+Work with S3, Redshift, and EMR to build data warehouses.
+
+Optimize query performance and automate workflows.
+
+Collaborate with data scientists and business analysts.
+Skills: SQL, Python, AWS, Spark, Airflow, Big Data tools.
+Qualification: B.Tech/M.Tech in Computer Science, Data Science, or IT.
+
+
+------------------------------------------------------
+2. Machine Learning Engineer — NVIDIA
+
+Full Job Description:
+NVIDIA’s ML Engineers design and optimize AI models for computer vision and natural language tasks.
+Responsibilities:
+
+Build ML pipelines and neural networks using TensorFlow and PyTorch.
+
+Optimize GPU performance for deep learning models.
+
+Collaborate with data scientists to integrate models into products.
+Skills: Python, TensorFlow, CUDA, Deep Learning, Data Preprocessing.
+Qualification: B.E./M.Tech in AI, Data Science, or CS.
+
+
+--------------------------------------------------------------
+3. DevOps Engineer — Red Hat
+
+Full Job Description:
+DevOps Engineers at Red Hat ensure smooth CI/CD deployment and scalability for enterprise solutions.
+Responsibilities:
+
+Manage CI/CD pipelines with Jenkins or GitLab.
+
+Automate deployment using Docker and Kubernetes.
+
+Maintain observability using Prometheus, Grafana, or ELK stack.
+Skills: Linux, Scripting (Bash, Python), Kubernetes, Jenkins, Terraform.
+Qualification: B.Tech (CS/IT/ECE).
+
+
+---------------------------------------------------------------------
+4. Game Developer — Ubisoft
+
+Full Job Description:
+Ubisoft’s Game Developers create immersive gaming experiences using advanced rendering and physics systems.
+Responsibilities:
+
+Develop gameplay logic, AI, and multiplayer systems.
+
+Optimize graphics and performance across platforms.
+
+Work with designers and artists for world-building.
+Skills: C++, Unity, Unreal Engine, Blender, Git.
+Qualification: B.Tech (CS, Game Development, or related).
+
+
+---------------------------------------------------------------------
+5. UI/UX Engineer — Adobe
+
+Full Job Description:
+Adobe’s UI/UX Engineers create intuitive user experiences across digital platforms.
+Responsibilities:
+
+Build interactive prototypes with Figma or Adobe XD.
+
+Ensure responsive design and accessibility compliance.
+
+Conduct user testing and feedback analysis.
+Skills: HTML, CSS, JavaScript, Figma, React, UX research.
+Qualification: B.Des / B.Tech with design background.
+
+----------------------------------------------------
+⚙️ CORE & MANUFACTURING ENGINEERING JOBS
+-------------------------------------------------------
+
+6. Production Engineer — Larsen & Toubro
+
+Full Job Description:
+Responsible for planning, supervising, and improving manufacturing processes for infrastructure or machinery.
+Responsibilities:
+
+Oversee daily production and assembly line activities.
+
+Implement Lean and Six Sigma for process efficiency.
+
+Maintain quality control and machinery health.
+Skills: AutoCAD, Production Planning, Lean Manufacturing, SAP.
+Qualification: B.E./B.Tech in Mechanical or Industrial Engineering.
+
+
+----------------------------------------------------------------------
+7. Quality Assurance Engineer — Bosch
+
+Full Job Description:
+Ensures quality compliance across design, materials, and production in automotive components.
+Responsibilities:
+
+Perform root cause analysis and defect prevention.
+
+Create quality reports and documentation.
+
+Coordinate with suppliers for standard compliance.
+Skills: Quality Tools, SPC, Six Sigma, ISO 9001.
+Qualification: B.Tech in Mechanical, Production, or Mechatronics.
+
+
+-------------------------------------------------------------------------
+8. HVAC Design Engineer — Voltas
+
+Full Job Description:
+Designs efficient air conditioning and ventilation systems for commercial and residential buildings.
+Responsibilities:
+
+Perform heat load calculations.
+
+Prepare duct layouts and equipment schedules.
+
+Coordinate with architects and contractors.
+Skills: AutoCAD, HAP, Revit MEP, HVAC Codes.
+Qualification: B.E. Mechanical.
+
+
+---------------------------------------------------------------
+9. Civil Structural Engineer — Shapoorji Pallonji
+
+Full Job Description:
+Designs and analyzes structural components for construction projects.
+Responsibilities:
+
+Prepare structural analysis reports and reinforcement drawings.
+
+Conduct load testing and feasibility studies.
+
+Ensure safety and compliance with IS codes.
+Skills: STAAD.Pro, ETABS, AutoCAD, MS Project.
+Qualification: B.Tech in Civil Engineering.
+
+-------------------------------------------------------
+
+10. Electrical Maintenance Engineer — Schneider Electric
+
+Full Job Description:
+Responsible for preventive maintenance and troubleshooting of electrical systems in industrial facilities.
+Responsibilities:
+
+Inspect switchgear, transformers, and circuit breakers.
+
+Plan maintenance schedules and minimize downtime.
+
+Ensure compliance with safety standards.
+Skills: PLC, SCADA, Power Systems, Electrical Safety.
+Qualification: B.Tech in Electrical or EEE.
+
+----------------------------------------------------
+🤖 AI, ROBOTICS & EMBEDDED SYSTEMS JOBS
+----------------------------------------------------
+
+11. Embedded Systems Engineer — Intel
+
+Full Job Description:
+Develops and optimizes firmware for embedded devices and processors.
+Responsibilities:
+
+Write device drivers in C/C++.
+
+Work with ARM-based microcontrollers.
+
+Debug hardware-software interfaces.
+Skills: C, C++, RTOS, Microcontrollers, UART, SPI, I2C.
+Qualification: B.Tech in ECE, EEE, or Mechatronics.
+
+----------------------------------------------------------------------------
+
+12. IoT Engineer — Honeywell
+
+Full Job Description:
+Designs and deploys connected IoT systems for smart buildings and industries.
+Responsibilities:
+
+Develop IoT edge devices and cloud connectivity.
+
+Handle MQTT protocols, sensors, and APIs.
+
+Visualize data via dashboards.
+Skills: Python, Node-RED, MQTT, Cloud IoT Core, Embedded C.
+Qualification: B.E. in ECE/CS/Instrumentation.
+
+---------------------------------------------------------------------------
+13. Automation Engineer — ABB
+
+Full Job Description:
+Automates industrial processes using robotics and PLCs.
+Responsibilities:
+
+Program PLCs for assembly lines.
+
+Integrate robotic systems with sensors and drives.
+
+Test and troubleshoot automated setups.
+Skills: PLC, SCADA, HMI, Robotics, Industrial Networking.
+Qualification: B.Tech (EEE, Mechatronics, ECE).
+
+
+---------------------------------------------------------------------------
+14. Drone Engineer — ideaForge
+
+Full Job Description:
+Designs UAV systems for surveillance and mapping.
+Responsibilities:
+
+Develop control algorithms and communication modules.
+
+Integrate cameras, sensors, and GPS.
+
+Conduct flight tests and calibrations.
+Skills: C++, ROS, PID control, Computer Vision.
+Qualification: B.Tech (ECE, Mechanical, Aerospace).
+
+-------------------------------------------------------------------
+☁️ CLOUD, NETWORKING & SECURITY JOBS
+-------------------------------------------------------------------
+
+15. Network Engineer — Juniper Networks
+
+Full Job Description:
+Builds, configures, and maintains enterprise network infrastructure.
+Responsibilities:
+
+Setup routers, switches, and firewalls.
+
+Troubleshoot LAN/WAN issues.
+
+Implement network monitoring tools.
+Skills: CCNA/CCNP, Routing Protocols, Firewalls, VPNs.
+Qualification: B.Tech (IT/ECE).
+
+--------------------------------------------------------------
+
+16. Cloud Security Engineer — Palo Alto Networks
+
+Full Job Description:
+Protects cloud environments from cyber threats and vulnerabilities.
+Responsibilities:
+
+Conduct vulnerability scans and security assessments.
+
+Configure IAM and encryption.
+
+Monitor cloud traffic anomalies.
+Skills: AWS/Azure Security, SIEM, IAM, Python.
+Qualification: B.Tech (CSE/ECE), Security+ or CISSP certified.
+
+-------------------------------------------------
+🧭 PRODUCT, MANAGEMENT & ANALYTICS ROLES
+------------------------------------------------
+
+17. Product Manager — Zoho
+
+Full Job Description:
+Owns end-to-end product lifecycle for Zoho SaaS tools.
+Responsibilities:
+
+Define vision, roadmap, and success metrics.
+
+Collaborate with engineering and marketing teams.
+
+Analyze user data to improve UX.
+Skills: Agile, Product Analytics, Communication, UX Design.
+Qualification: B.Tech + MBA preferred.
+
+-----------------------------------------------------------
+
+18. Business Analyst — Accenture
+
+Full Job Description:
+Translates client requirements into technical solutions.
+Responsibilities:
+
+Gather and document business processes.
+
+Perform data analysis and reporting.
+
+Work with developers to implement digital solutions.
+Skills: SQL, Excel, Power BI, Communication.
+Qualification: B.Tech/MBA.
+
+----------------------------------------------------------------------
+
+19. Technical Support Engineer — Dell
+
+Full Job Description:
+Provides troubleshooting and resolution for hardware and software issues.
+Responsibilities:
+
+Diagnose system and network issues.
+
+Guide customers through problem resolution.
+
+Document solutions for knowledge bases.
+Skills: Windows/Linux, Networking, Ticketing Tools.
+Qualification: B.Tech (IT/ECE/CS).
+
+---------------------------------------------------------------------------
+
+20. R&D Engineer — DRDO
+
+Full Job Description:
+Works on defense research projects involving sensors, electronics, or propulsion.
+Responsibilities:
+
+Develop prototypes and test models.
+
+Perform simulations and data analysis.
+
+Support field trials and research papers.
+Skills: MATLAB, LabVIEW, Embedded Systems, Simulation.
+Qualification: B.E./M.Tech in ECE, Mechanical, or Physics.

@@ -28,13 +28,17 @@
     "date-fns": "^4.1.0",
     "dotenv": "^17.2.3",
     "draft-js": "^0.11.7",
+    "formidable": "^3.5.4",
     "html2pdf.js": "^0.10.3",
     "jspdf": "^3.0.2",
     "lucide-react": "^0.408.0",
+    "mammoth": "^1.11.0",
     "mongodb": "^6.20.0",
     "mongoose": "^8.9.5",
     "next": "14.2.26",
     "next-nprogress-bar": "^2.3.12",
+    "pdf-parse": "^2.4.5",
+    "pdfjs-dist": "^5.4.296",
     "quill": "^2.0.3",
     "react": "^18",
     "react-datepicker": "^8.8.0",
@@ -45,11 +49,13 @@
     "react-web-share": "^2.0.2",
     "tailwind-merge": "^2.4.0",
     "tailwindcss-animate": "^1.0.7",
+    "tesseract.js": "^6.0.1",
     "uuid": "^10.0.0",
     "xlsx": "^0.18.5",
     "zod": "^3.23.8"
   },
   "devDependencies": {
+    "@types/formidable": "^3.4.6",
     "@types/node": "^20",
     "@types/react": "^18",
     "@types/react-dom": "^18",
@@ -59,3 +65,4 @@
     "typescript": "^5"
   }
 }
+

@@ -664,7 +664,7 @@ const OrganizationsForm = ({ params }: { params: { id: string } }) => {
                               handleChange(index, e);
                             }}
                           />
-                          <div className="absolute right-2 top-1/2 -translate-y-1/2 pointer-events-none text-slate-400">📅</div>
+                          <div className="absolute right-2 top-1/2 -translate-y-1/2 pointer-events-none text-slate-400"></div>
                         </div>
                       </FormControl>
                       <FormMessage />
@@ -689,7 +689,7 @@ const OrganizationsForm = ({ params }: { params: { id: string } }) => {
                               handleChange(index, e);
                             }}
                           />
-                          <div className="absolute right-2 top-1/2 -translate-y-1/2 pointer-events-none text-slate-400">📅</div>
+                          <div className="absolute right-2 top-1/2 -translate-y-1/2 pointer-events-none text-slate-400"></div>
                         </div>
                       </FormControl>
                       <FormMessage />

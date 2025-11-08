@@ -1,78 +1,79 @@
+
 "use client";
 
-import React from "react";
+import React, { useEffect, useMemo, useState } from "react";
 import { useFormContext } from "@/lib/context/FormProvider";
-import { Button } from "@/components/ui/button";
 import { Label } from "@/components/ui/label";
-import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
-import { Slider } from "@/components/ui/slider";
-
-const FONT_FAMILIES = [
-  { label: "Inter", value: "Inter, sans-serif" },
-  { label: "Roboto", value: "Roboto, sans-serif" },
-  { label: "Poppins", value: "Poppins, sans-serif" },
-  { label: "Open Sans", value: "Open Sans, sans-serif" },
-  { label: "Montserrat", value: "Montserrat, sans-serif" },
-  { label: "Lora", value: "Lora, serif" },
-  { label: "Merriweather", value: "Merriweather, serif" },
-  { label: "Times New Roman", value: "'Times New Roman', serif" },
-  { label: "Courier New", value: "'Courier New', monospace" },
-  { label: "Playfair Display", value: "Playfair Display, serif" },
-];
+import { availableFonts } from "@/lib/fields";
 
 export default function FontControls() {
   const { formData, handleInputChange } = useFormContext();
 
-  const handleFontChange = (value: string) => {
-    handleInputChange({
-      target: { name: "themeFont", value },
-    });
-  };
+  // derive a short family name (first family token) used for Google Fonts loading & CSS font-family
+  const fontFamilies = useMemo(
+    () =>
+      availableFonts.map((f) => {
+        // value is like: "Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue'"
+        const first = String(f.value).split(",")[0].trim().replace(/['"]/g, "");
+        return { label: f.label, value: f.value, family: first };
+      }),
+    []
+  );
 
-  const handleFontSizeChange = (value: number[]) => {
-    handleInputChange({
-      target: { name: "fontSize", value: value[0].toString() },
-    });
+  // load Google Fonts for the available families (Inter, Roboto, Lora, Montserrat, Poppins)
+  useEffect(() => {
+    if (typeof window === "undefined") return;
+
+    const id = "font-controls-google-fonts";
+    if (document.getElementById(id)) return;
+
+    const familiesParam = fontFamilies
+      .map((f) => `family=${encodeURIComponent(f.family.replace(/ /g, "+"))}`)
+      .join("&");
+
+    const href = `https://fonts.googleapis.com/css2?${familiesParam}&display=swap`;
+    const link = document.createElement("link");
+    link.id = id;
+    link.rel = "stylesheet";
+    link.href = href;
+    document.head.appendChild(link);
+  }, [fontFamilies]);
+
+  // current font (string equals the full value from availableFonts, e.g. "Inter, system-ui, ...")
+  const currentFont = formData?.themeFont || availableFonts[0].value;
+  const [selected, setSelected] = useState<string>(currentFont);
+
+  // sync when external formData changes
+  useEffect(() => {
+    setSelected(formData?.themeFont || availableFonts[0].value);
+  }, [formData]);
+
+  const onChange = (val: string) => {
+    setSelected(val);
+    handleInputChange({ target: { name: "themeFont", value: val } });
   };
 
   return (
     <div className="p-5 bg-white shadow-lg rounded-lg border border-slate-200 my-4">
-      <h2 className="text-lg font-semibold mb-3">🎨 Font & Size Settings</h2>
+      <h2 className="text-lg font-semibold mb-3">🎨 Font Settings</h2>
 
-      <div className="flex flex-col md:flex-row gap-5 items-center">
-        {/* Font Selector */}
-        <div className="flex flex-col w-full">
+      <div className="flex flex-col gap-3 items-start">
+        <div className="w-full">
           <Label className="text-sm font-medium mb-1">Font Family</Label>
-          <Select
-            onValueChange={handleFontChange}
-            value={formData?.themeFont || FONT_FAMILIES[0].value}
-          >
-            <SelectTrigger className="w-full">
-              <SelectValue placeholder="Choose a font" />
-            </SelectTrigger>
-            <SelectContent>
-              {FONT_FAMILIES.map((f) => (
-                <SelectItem key={f.value} value={f.value}>
-                  <span style={{ fontFamily: f.value }}>{f.label}</span>
-                </SelectItem>
-              ))}
-            </SelectContent>
-          </Select>
-        </div>
 
-        {/* Font Size */}
-        <div className="flex flex-col w-full">
-          <Label className="text-sm font-medium mb-1">Font Size</Label>
-          <Slider
-            defaultValue={[parseInt(formData?.fontSize || "14")]}
-            min={10}
-            max={24}
-            step={1}
-            onValueChange={handleFontSizeChange}
-          />
-          <span className="text-xs mt-1 text-gray-500">
-            {formData?.fontSize || "14"}px
-          </span>
+          <select
+            className="w-full px-3 py-2 border rounded-md focus:outline-none"
+            value={selected}
+            onChange={(e) => onChange(e.target.value)}
+            // apply the selected font to the select itself so the chosen option appears in its font
+            style={{ fontFamily: selected }}
+          >
+            {fontFamilies.map((f) => (
+              <option key={f.value} value={f.value} style={{ fontFamily: f.value }}>
+                {f.label}
+              </option>
+            ))}
+          </select>
         </div>
       </div>
     </div>
