@@ -83,7 +83,7 @@ const page = () => {
                 <AtomIcon className="w-6 h-6" />
               </div>
               <div className="text-left">
-                <h3 className="font-semibold text-lg">ATS Optimization</h3>
+                <h3 className="font-semibold text-lg">ATS Score Analyzer</h3>
                 <p className="text-sm text-gray-600 mt-1">Analyze and optimize your resume for Applicant Tracking Systems — keywords & formatting tips.</p>
                 <div className="mt-3 text-sm text-primary-700 font-medium group-hover:underline">Open ATS →</div>
               </div>

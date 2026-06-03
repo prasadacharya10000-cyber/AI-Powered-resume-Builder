@@ -70,7 +70,7 @@ const FinalResumeView: React.FC<FinalResumeViewProps> = ({
   return (
     <>
       <PageWrapper>
-        <FormProvider params={params}>
+        <FormProvider params={params} initialData={formData}>
           <div id="no-print">
             <Header />
             <div className="my-10 mx-10 md:mx-20 lg:mx-36">

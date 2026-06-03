@@ -260,6 +260,12 @@ const ResumeEditForm = ({
                   phone: formData?.phone,
                   email: formData?.email,
                   summary: formData?.summary,
+                  cgpaVerified: formData?.cgpaVerified ?? false,
+  cgpa: formData?.cgpa ?? "",
+  cgpaVerifiedIndex:
+    typeof formData?.cgpaVerifiedIndex === "number"
+      ? formData.cgpaVerifiedIndex
+      : null,
                 };
 
                 const updateResult = await updateResume({

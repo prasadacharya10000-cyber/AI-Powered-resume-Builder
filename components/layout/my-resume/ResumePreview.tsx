@@ -532,7 +532,14 @@ const ResumePreview: React.FC<ResumePreviewProps> = ({ download = false }) => {
       index: 4,
       component: EducationalPreview,
       // pass showCgpa prop (boolean) to EducationalPreview
-      props: { showCgpa: Boolean(formData?.cgpaVerified) },
+      props: {
+        showCgpa: Boolean(formData?.cgpaVerified),
+        verifiedCgpa: formData?.cgpa,
+        verifiedIndex:
+          typeof formData?.cgpaVerifiedIndex === "number"
+            ? formData.cgpaVerifiedIndex
+            : null,
+      },
       condition: (formData?.education?.length ?? 0) > 0,
     },
     { index: 5, component: ProjectsPreview, condition: (formData?.projects?.length ?? 0) > 0 },

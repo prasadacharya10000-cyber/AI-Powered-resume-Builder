@@ -1,3 +1,159 @@
+// "use client";
+
+// import {
+//   ReactNode,
+//   useEffect,
+//   useState,
+//   createContext,
+//   useContext,
+// } from "react";
+// import { fetchResume } from "../actions/resume.actions";
+
+// interface FormContextType {
+//   formData: any;
+//   handleInputChange: (e: { target: { name: string; value: any } }) => void;
+//   activeFormIndex: number;
+//   setActiveFormIndex: (index: number) => void;
+// }
+
+// const FormContext = createContext<FormContextType | undefined>(undefined);
+
+// export const FormProvider = ({
+//   params,
+//   children,
+// }: {
+//   params: { id: string };
+//   children: ReactNode;
+// }) => {
+//   const [formData, setFormData] = useState<any>({});
+//   const [activeFormIndex, setActiveFormIndex] = useState(1);
+
+//   useEffect(() => {
+//     const loadResumeData = async () => {
+//       try {
+//         const resumeData = await fetchResume(params.id);
+//         setFormData(JSON.parse(resumeData));
+//       } catch (error) {
+//         console.error("Error fetching resume:", error);
+//       }
+//     };
+
+//     loadResumeData();
+//   }, [params.id]);
+
+//   const handleInputChange = (e: { target: { name: string; value: any } }) => {
+//     const { name, value } = e.target;
+//     setFormData((prevData: any) => ({
+//       ...prevData,
+//       [name]: value,
+//     }));
+//   };
+
+//   const contextValue: FormContextType = {
+//     formData,
+//     handleInputChange,
+//     activeFormIndex,
+//     setActiveFormIndex,
+//   };
+
+//   return (
+//     <FormContext.Provider value={contextValue}>{children}</FormContext.Provider>
+//   );
+// };
+
+// export const useFormContext = () => {
+//   const context = useContext(FormContext);
+//   if (!context) {
+//     throw new Error("useFormContext must be used within a FormProvider");
+//   }
+//   return context;
+// };
+
+// "use client";
+
+// import {
+//   ReactNode,
+//   useEffect,
+//   useState,
+//   createContext,
+//   useContext,
+// } from "react";
+// import { fetchResume } from "../actions/resume.actions";
+
+// interface FormContextType {
+//   formData: any;
+//   handleInputChange: (e: { target: { name: string; value: any } }) => void;
+//   activeFormIndex: number;
+//   setActiveFormIndex: (index: number) => void;
+// }
+
+// const FormContext = createContext<FormContextType | undefined>(undefined);
+
+// export const FormProvider = ({
+//   params,
+//   children,
+//   initialData,
+// }: {
+//   params: { id: string };
+//   children: ReactNode;
+//   initialData?: any;
+// }) => {
+//   const [formData, setFormData] = useState<any>(initialData ?? {});
+//   const [activeFormIndex, setActiveFormIndex] = useState(1);
+
+//   /**
+//    * 🔥 IMPORTANT
+//    * If initialData is passed (FinalResumeView),
+//    * use it directly instead of refetching.
+//    */
+//   useEffect(() => {
+//     if (initialData && Object.keys(initialData).length > 0) {
+//       setFormData(initialData);
+//       return;
+//     }
+
+//     const loadResumeData = async () => {
+//       try {
+//         const resumeData = await fetchResume(params.id);
+//         setFormData(JSON.parse(resumeData));
+//       } catch (error) {
+//         console.error("Error fetching resume:", error);
+//       }
+//     };
+
+//     loadResumeData();
+//   }, [params.id, initialData]);
+
+//   const handleInputChange = (e: { target: { name: string; value: any } }) => {
+//     const { name, value } = e.target;
+//     setFormData((prevData: any) => ({
+//       ...prevData,
+//       [name]: value,
+//     }));
+//   };
+
+//   const contextValue: FormContextType = {
+//     formData,
+//     handleInputChange,
+//     activeFormIndex,
+//     setActiveFormIndex,
+//   };
+
+//   return (
+//     <FormContext.Provider value={contextValue}>
+//       {children}
+//     </FormContext.Provider>
+//   );
+// };
+
+// export const useFormContext = () => {
+//   const context = useContext(FormContext);
+//   if (!context) {
+//     throw new Error("useFormContext must be used within a FormProvider");
+//   }
+//   return context;
+// };
+
 "use client";
 
 import {
@@ -9,6 +165,9 @@ import {
 } from "react";
 import { fetchResume } from "../actions/resume.actions";
 
+/* -----------------------------
+   Context Types
+------------------------------*/
 interface FormContextType {
   formData: any;
   handleInputChange: (e: { target: { name: string; value: any } }) => void;
@@ -16,19 +175,37 @@ interface FormContextType {
   setActiveFormIndex: (index: number) => void;
 }
 
+/* -----------------------------
+   Provider Props Type (FIX)
+------------------------------*/
+interface FormProviderProps {
+  params: { id: string };
+  children: ReactNode;
+  initialData?: any; // ✅ NEW (for PDF / Final view)
+}
+
 const FormContext = createContext<FormContextType | undefined>(undefined);
 
+/* -----------------------------
+   Provider
+------------------------------*/
 export const FormProvider = ({
   params,
   children,
-}: {
-  params: { id: string };
-  children: ReactNode;
-}) => {
-  const [formData, setFormData] = useState<any>({});
+  initialData,
+}: FormProviderProps) => {
+  // ✅ IMPORTANT: use initialData if provided
+  const [formData, setFormData] = useState<any>(initialData ?? {});
   const [activeFormIndex, setActiveFormIndex] = useState(1);
 
   useEffect(() => {
+    // 🔥 If FinalResumeView passes data, DO NOT refetch
+    if (initialData && Object.keys(initialData).length > 0) {
+      setFormData(initialData);
+      return;
+    }
+
+    // Otherwise (edit mode), fetch normally
     const loadResumeData = async () => {
       try {
         const resumeData = await fetchResume(params.id);
@@ -39,9 +216,14 @@ export const FormProvider = ({
     };
 
     loadResumeData();
-  }, [params.id]);
+  }, [params.id, initialData]);
 
-  const handleInputChange = (e: { target: { name: string; value: any } }) => {
+  /* -----------------------------
+     Input Handler
+  ------------------------------*/
+  const handleInputChange = (e: {
+    target: { name: string; value: any };
+  }) => {
     const { name, value } = e.target;
     setFormData((prevData: any) => ({
       ...prevData,
@@ -57,10 +239,15 @@ export const FormProvider = ({
   };
 
   return (
-    <FormContext.Provider value={contextValue}>{children}</FormContext.Provider>
+    <FormContext.Provider value={contextValue}>
+      {children}
+    </FormContext.Provider>
   );
 };
 
+/* -----------------------------
+   Hook
+------------------------------*/
 export const useFormContext = () => {
   const context = useContext(FormContext);
   if (!context) {

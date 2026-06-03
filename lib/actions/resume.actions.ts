@@ -105,6 +105,9 @@ export async function updateResume({
     themeFont: string;
     fontSize: string;
     title: string;
+    cgpaVerified: boolean;
+cgpa: number | string;
+cgpaVerifiedIndex: number | null;
   }>;
 }) {
   try {

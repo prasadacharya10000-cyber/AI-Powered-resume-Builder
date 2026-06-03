@@ -4,9 +4,9 @@ if (!GEMINI_API_KEY) {
   console.warn("[Gemini] Missing GEMINI_API_KEY in environment variables");
 }
 
-let GEMINI_MODEL = process.env.GEMINI_MODEL_NAME || "gemini-2.0-flash";
+let GEMINI_MODEL = process.env.GEMINI_MODEL_NAME || "gemini-2.5-flash";
 
-/** Normalize model name (accepts gemini-2.0-flash or models/gemini-2.0-flash) */
+/** Normalize model name (accepts gemini-2.5-flash or models/gemini-2.5-flash) */
 function normalizeModelName(model: string) {
   if (!model) return model;
   return model.startsWith("models/") ? model : `models/${model}`;

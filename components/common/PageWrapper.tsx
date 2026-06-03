@@ -15,4 +15,49 @@ const PageWrapper = ({ children }: { children: ReactNode }) => {
   );
 };
 
-export default PageWrapper;
+// export default PageWrapper;
+
+// import React, { ReactNode } from "react";
+
+// const PageWrapper = ({ children }: { children: ReactNode }) => {
+//   return (
+//     <div
+//       className="
+//         min-h-screen w-full
+//         bg-[linear-gradient(180deg,#fb7185_0%,#fda4af_35%,#fecdd3_65%,#fff1f2_100%)]
+//       "
+//     >
+//       {children}
+//     </div>
+//   );
+// };
+
+// export default PageWrapper;
+
+
+// import React, { ReactNode } from "react";
+
+// const PageWrapper = ({ children }: { children: ReactNode }) => {
+//   return (
+//     <div className="relative min-h-screen w-full overflow-hidden bg-[#fff1f2]">
+      
+//       {/* Animated gradient background */}
+//       <div
+//         aria-hidden="true"
+//         className="
+//           absolute inset-0
+//           bg-[linear-gradient(180deg,#ef4444,#fb7185,#fda4af,#fecdd3,#fff1f2)]
+//           bg-[length:100%_200%]
+//           animate-gradientMove
+//         "
+//       />
+
+//       {/* Page content */}
+//       <div className="relative z-10">
+//         {children}
+//       </div>
+//     </div>
+//   );
+// };
+
+ export default PageWrapper;
